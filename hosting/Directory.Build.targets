@@ -1,0 +1,7 @@
+<Project>
+  <!-- Aspire.Hosting resolves YamlDotNet 18.1.0, which has GHSA-r5w3-c3gf-w53h. Remove once Aspire
+       asks for 18.1.2 or later. -->
+  <ItemGroup>
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
+  </ItemGroup>
+</Project>
